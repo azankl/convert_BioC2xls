@@ -1,0 +1,978 @@
+
+<collection>
+    <source>omia</source>
+    <date>20261203</date>
+    <key>jcollison</key>
+    <document>
+        <id>jcollison</id>
+        <passage>
+            <offset>0</offset>
+            <sentence>
+                <offset>0</offset>
+                <text>Seven malformed calves were submitted examination.</text>
+            </sentence>
+            <sentence>
+                <offset>51</offset>
+                <text>All cases shared a common morphology with the most striking lesions being severe facial dysplasia and complete prolapse of the eyes&#13;
+Furthermore, extensive brain malformations, including microencephaly, hydrocephalus, lobation of the cerebral hemispheres and compression of the brain were present.</text>
+                <annotation id="1">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0005274</infon>
+                    <location length="16" offset="81"/>
+                    <text>facial dysplasia</text>
+                </annotation>
+                <annotation id="2">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0001999</infon>
+                    <location length="16" offset="81"/>
+                    <text>facial dysplasia</text>
+                </annotation>
+                <annotation id="3">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0002750</infon>
+                    <location length="20" offset="111"/>
+                    <text>prolapse of the eyes</text>
+                </annotation>
+                <annotation id="4">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0000520</infon>
+                    <location length="20" offset="111"/>
+                    <text>prolapse of the eyes</text>
+                </annotation>
+                <annotation id="5">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/UPHENO_0071792</infon>
+                    <location length="29" offset="146"/>
+                    <text>extensive brain malformations</text>
+                </annotation>
+                <annotation id="6">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0000433</infon>
+                    <location length="14" offset="187"/>
+                    <text>microencephaly</text>
+                </annotation>
+                <annotation id="7">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0000252</infon>
+                    <location length="14" offset="187"/>
+                    <text>microencephaly</text>
+                </annotation>
+                <annotation id="8">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0001891</infon>
+                    <location length="13" offset="203"/>
+                    <text>hydrocephalus</text>
+                </annotation>
+                <annotation id="9">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0000238</infon>
+                    <location length="13" offset="203"/>
+                    <text>hydrocephalus</text>
+                </annotation>
+                <annotation id="10">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0002060</infon>
+                    <location length="36" offset="218"/>
+                    <text>lobation of the cerebral hemispheres</text>
+                </annotation>
+                <annotation id="11">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0008540</infon>
+                    <location length="36" offset="218"/>
+                    <text>lobation of the cerebral hemispheres</text>
+                </annotation>
+                <annotation id="12">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_tag">!create</infon>
+                    <infon key="upheno_comment">Cerebral compression</infon>
+                    <location length="24" offset="259"/>
+                    <text>compression of the brain</text>
+                </annotation>
+            </sentence>
+            <sentence>
+                <offset>350</offset>
+                <text>Subsequent data analysis of progeny of the sire revealed that around 0.5% of his offspring suffered from FDS&#13;
+Significant genetic linkage was obtained for three regions, including chromosome 26 where whole genome sequencing of a case-parent trio revealed two de novo variants perfectly associated with the disease: an intronic SNP in the DMBT1 gene and a single non-synonymous variant in the FGFR2 gene.</text>
+            </sentence>
+            <sentence>
+                <offset>754</offset>
+                <text>This FGFR2 missense variant (c.927G&gt;T) affects a gene encoding a member of the fibroblast growth factor receptor family, where amino acid sequence is highly conserved between members and across species.</text>
+            </sentence>
+            <sentence>
+                <offset>957</offset>
+                <text>It is predicted to change an evolutionary conserved tryptophan into a cysteine residue (p.Trp309Cys).</text>
+            </sentence>
+            <sentence>
+                <offset>1059</offset>
+                <text>Both variant alleles were proven to result from de novo mutation events in the germline of the sire.</text>
+            </sentence>
+            <sentence>
+                <offset>1161</offset>
+                <text>Five malformed Danish Holstein calves (cases 1-5) and the head of additional two cases (cases 6-7) were submitted for examination.</text>
+            </sentence>
+            <sentence>
+                <offset>1292</offset>
+                <text>Cases 1-5 and 7 were females while the sex of case 6 was not recorded&#13;
+All cases shared a common external morphology predominantly characterized by severe facial dysplasia and bilateral complete prolapse of the eyes (Fig. 1a).</text>
+                <annotation id="13">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0030071</infon>
+                    <location length="23" offset="148"/>
+                    <text>severe facial dysplasia</text>
+                </annotation>
+                <annotation id="14">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0001999</infon>
+                    <location length="23" offset="148"/>
+                    <text>severe facial dysplasia</text>
+                </annotation>
+                <annotation id="15">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0003743</infon>
+                    <location length="23" offset="148"/>
+                    <text>severe facial dysplasia</text>
+                </annotation>
+                <annotation id="16">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0030313</infon>
+                    <location length="23" offset="148"/>
+                    <text>severe facial dysplasia</text>
+                </annotation>
+                <annotation id="17">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0002750</infon>
+                    <location length="39" offset="176"/>
+                    <text>bilateral complete prolapse of the eyes</text>
+                </annotation>
+                <annotation id="18">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0000520</infon>
+                    <location length="39" offset="176"/>
+                    <text>bilateral complete prolapse of the eyes</text>
+                </annotation>
+            </sentence>
+            <sentence>
+                <offset>1519</offset>
+                <text>Therefore the anomaly was named FDS.</text>
+            </sentence>
+            <sentence>
+                <offset>1557</offset>
+                <text>Furthermore, all affected calves showed slight anterior bilateral symmetrical arthrogryposis and reduced body weight, e.g. 26.5 kg and 31.5 kg for the two full-term females (cases 2 and 3) compared to normally around 39.6 kg for normal females delivered at term.</text>
+                <annotation id="19">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0005684</infon>
+                    <location length="52" offset="40"/>
+                    <text>slight anterior bilateral symmetrical arthrogryposis</text>
+                </annotation>
+                <annotation id="20">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0001262</infon>
+                    <location length="19" offset="97"/>
+                    <text>reduced body weight</text>
+                </annotation>
+                <annotation id="21">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/FBcv_0007506</infon>
+                    <location length="19" offset="97"/>
+                    <text>reduced body weight</text>
+                </annotation>
+                <annotation id="22">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0004325</infon>
+                    <location length="19" offset="97"/>
+                    <text>reduced body weight</text>
+                </annotation>
+            </sentence>
+            <sentence>
+                <offset>1821</offset>
+                <text>Overall morphology showing malformation and reduced size of the head and slight bilateral anterior arthogryposis.</text>
+                <annotation id="23">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/UPHENO_0071982</infon>
+                    <location length="41" offset="27"/>
+                    <text>malformation and reduced size of the head</text>
+                </annotation>
+                <annotation id="24">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/UPHENO_0071560</infon>
+                    <location length="41" offset="27"/>
+                    <text>malformation and reduced size of the head</text>
+                </annotation>
+                <annotation id="25">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/ZP_0000124</infon>
+                    <location length="41" offset="27"/>
+                    <text>malformation and reduced size of the head</text>
+                </annotation>
+                <annotation id="26">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0000432</infon>
+                    <location length="41" offset="27"/>
+                    <text>malformation and reduced size of the head</text>
+                </annotation>
+                <annotation id="27">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0000433</infon>
+                    <location length="24" offset="44"/>
+                    <text>reduced size of the head</text>
+                </annotation>
+                <annotation id="28">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0000252</infon>
+                    <location length="24" offset="44"/>
+                    <text>reduced size of the head</text>
+                </annotation>
+                <annotation id="29">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0005684</infon>
+                    <location length="39" offset="73"/>
+                    <text>slight bilateral anterior arthogryposis</text>
+                </annotation>
+            </sentence>
+            <sentence>
+                <offset>1936</offset>
+                <text>Detail of a FDS case.</text>
+            </sentence>
+            <sentence>
+                <offset>1958</offset>
+                <text>Notice the prolapse of the eye, dysplasia and ventral deviation of the vicerocranium, protrusion of the tongue and the reduced size of the calvarium.</text>
+                <annotation id="30">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0000520</infon>
+                    <location length="19" offset="11"/>
+                    <text>prolapse of the eye</text>
+                </annotation>
+                <annotation id="31">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0002750</infon>
+                    <location length="19" offset="11"/>
+                    <text>prolapse of the eye</text>
+                </annotation>
+                <annotation id="32">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/UPHENO_0071982</infon>
+                    <location length="52" offset="32"/>
+                    <text>dysplasia and ventral deviation of the vicerocranium</text>
+                </annotation>
+                <annotation id="33">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/UPHENO_0071560</infon>
+                    <location length="52" offset="32"/>
+                    <text>dysplasia and ventral deviation of the vicerocranium</text>
+                </annotation>
+                <annotation id="34">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/ZP_0000124</infon>
+                    <location length="52" offset="32"/>
+                    <text>dysplasia and ventral deviation of the vicerocranium</text>
+                </annotation>
+                <annotation id="35">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0000432</infon>
+                    <location length="52" offset="32"/>
+                    <text>dysplasia and ventral deviation of the vicerocranium</text>
+                </annotation>
+                <annotation id="36">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_tag">!rare</infon>
+                    <infon key="upheno_comment">Vicerocranial malformation</infon>
+                    <location length="52" offset="32"/>
+                    <text>dysplasia and ventral deviation of the vicerocranium</text>
+                </annotation>
+                <annotation id="37">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/UPHENO_0085879</infon>
+                    <location length="24" offset="86"/>
+                    <text>protrusion of the tongue</text>
+                </annotation>
+                <annotation id="38">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0010808</infon>
+                    <location length="24" offset="86"/>
+                    <text>protrusion of the tongue</text>
+                </annotation>
+                <annotation id="39">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0009908</infon>
+                    <location length="24" offset="86"/>
+                    <text>protrusion of the tongue</text>
+                </annotation>
+                <annotation id="40">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0000252</infon>
+                    <location length="29" offset="119"/>
+                    <text>reduced size of the calvarium</text>
+                </annotation>
+                <annotation id="41">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0030315</infon>
+                    <location length="29" offset="119"/>
+                    <text>reduced size of the calvarium</text>
+                </annotation>
+                <annotation id="42">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0000433</infon>
+                    <location length="29" offset="119"/>
+                    <text>reduced size of the calvarium</text>
+                </annotation>
+            </sentence>
+            <sentence>
+                <offset>2110</offset>
+                <text>Longitudinal section of the head.</text>
+            </sentence>
+            <sentence>
+                <offset>2144</offset>
+                <text>The nasal septum (NS) is deviated ventrally.</text>
+                <annotation id="43">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/UPHENO_0084830</infon>
+                    <location length="43" offset="0"/>
+                    <text>The nasal septum (NS) is deviated ventrally</text>
+                </annotation>
+                <annotation id="44">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_tag">?unsure</infon>
+                    <infon key="upheno_comment">Ventral nasal septal deviation</infon>
+                    <location length="43" offset="0"/>
+                    <text>The nasal septum (NS) is deviated ventrally</text>
+                </annotation>
+            </sentence>
+            <sentence>
+                <offset>2189</offset>
+                <text>The cerebrum (C) is compressed and protrudes through the fontanella (arrow) and the occipital lobes are dislocated caudally (*).</text>
+                <annotation id="45">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_tag">!rare</infon>
+                    <infon key="upheno_comment">Cerebral protrusion</infon>
+                    <location length="63" offset="4"/>
+                    <text>cerebrum (C) is compressed and protrudes through the fontanella</text>
+                </annotation>
+                <annotation id="46">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0008540</infon>
+                    <location length="63" offset="4"/>
+                    <text>cerebrum (C) is compressed and protrudes through the fontanella</text>
+                </annotation>
+                <annotation id="47">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0002060</infon>
+                    <location length="63" offset="4"/>
+                    <text>cerebrum (C) is compressed and protrudes through the fontanella</text>
+                </annotation>
+                <annotation id="48">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_tag">!create</infon>
+                    <infon key="upheno_comment">Cerebral compression</infon>
+                    <location length="26" offset="4"/>
+                    <text>cerebrum (C) is compressed</text>
+                </annotation>
+                <annotation id="49">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_tag">!rare</infon>
+                    <infon key="upheno_comment">Occipital lobe dislocation</infon>
+                    <location length="39" offset="84"/>
+                    <text>occipital lobes are dislocated caudally</text>
+                </annotation>
+                <annotation id="50">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0000804</infon>
+                    <location length="39" offset="84"/>
+                    <text>occipital lobes are dislocated caudally</text>
+                </annotation>
+                <annotation id="51">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/UPHENO_0086926</infon>
+                    <location length="39" offset="84"/>
+                    <text>occipital lobes are dislocated caudally</text>
+                </annotation>
+            </sentence>
+            <sentence>
+                <offset>2318</offset>
+                <text>The cerebellum (arrowheads) is compressed and dislocated caudally.</text>
+                <annotation id="52">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_tag">!rare</infon>
+                    <infon key="upheno_comment">Cerebellar dislocation</infon>
+                    <location length="61" offset="4"/>
+                    <text>cerebellum (arrowheads) is compressed and dislocated caudally</text>
+                </annotation>
+                <annotation id="53">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0000849</infon>
+                    <location length="61" offset="4"/>
+                    <text>cerebellum (arrowheads) is compressed and dislocated caudally</text>
+                </annotation>
+                <annotation id="54">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0001317</infon>
+                    <location length="61" offset="4"/>
+                    <text>cerebellum (arrowheads) is compressed and dislocated caudally</text>
+                </annotation>
+                <annotation id="55">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0001317</infon>
+                    <location length="37" offset="4"/>
+                    <text>cerebellum (arrowheads) is compressed</text>
+                </annotation>
+            </sentence>
+            <sentence>
+                <offset>2386</offset>
+                <text>Radiograph of the same specimen as shown in c.</text>
+            </sentence>
+            <sentence>
+                <offset>2433</offset>
+                <text>In addition to the lesions presented in c, the abnormal shape and reduced size of the cranial vault is evident.</text>
+                <annotation id="56">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0030315</infon>
+                    <location length="52" offset="47"/>
+                    <text>abnormal shape and reduced size of the cranial vault</text>
+                </annotation>
+                <annotation id="57">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0002683</infon>
+                    <location length="52" offset="47"/>
+                    <text>abnormal shape and reduced size of the cranial vault</text>
+                </annotation>
+                <annotation id="58">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/UPHENO_0069412</infon>
+                    <location length="52" offset="47"/>
+                    <text>abnormal shape and reduced size of the cranial vault</text>
+                </annotation>
+                <annotation id="59">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0000074</infon>
+                    <location length="52" offset="47"/>
+                    <text>abnormal shape and reduced size of the cranial vault</text>
+                </annotation>
+            </sentence>
+            <sentence>
+                <offset>2545</offset>
+                <text>Notice the very thin occipital bones (arrowhead) and the severely malformed and undersized maxilla.</text>
+                <annotation id="60">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_tag">!create</infon>
+                    <infon key="upheno_comment">Thin occipital bones</infon>
+                    <location length="20" offset="16"/>
+                    <text>thin occipital bones</text>
+                </annotation>
+                <annotation id="61">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0000074</infon>
+                    <location length="20" offset="16"/>
+                    <text>thin occipital bones</text>
+                </annotation>
+                <annotation id="62">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/UPHENO_0069269</infon>
+                    <location length="20" offset="16"/>
+                    <text>thin occipital bones</text>
+                </annotation>
+                <annotation id="63">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/UPHENO_0046510</infon>
+                    <location length="41" offset="57"/>
+                    <text>severely malformed and undersized maxilla</text>
+                </annotation>
+                <annotation id="64">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0000097</infon>
+                    <location length="41" offset="57"/>
+                    <text>severely malformed and undersized maxilla</text>
+                </annotation>
+                <annotation id="65">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/UPHENO_0071514</infon>
+                    <location length="41" offset="57"/>
+                    <text>severely malformed and undersized maxilla</text>
+                </annotation>
+                <annotation id="66">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0000326</infon>
+                    <location length="41" offset="57"/>
+                    <text>severely malformed and undersized maxilla</text>
+                </annotation>
+                <annotation id="67">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0000455</infon>
+                    <location length="41" offset="57"/>
+                    <text>severely malformed and undersized maxilla</text>
+                </annotation>
+            </sentence>
+            <sentence>
+                <offset>2646</offset>
+                <text>The overall size of the head was reduced (microcephaly)&#13;
+The vicerocranium showed severe dysplasia with shortening and ventral deviation of the nasal structures, micrognatia superior, shortened mandibles and protrusion of the tongue&#13;
+Palatoschisis was present in case 1 and two cases had gingival hyperplasia in relation to the incisor teeth, which in all cases showed varying degrees of misalignment.</text>
+                <annotation id="68">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0000252</infon>
+                    <location length="51" offset="4"/>
+                    <text>overall size of the head was reduced (microcephaly)</text>
+                </annotation>
+                <annotation id="69">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0000433</infon>
+                    <location length="50" offset="4"/>
+                    <text>overall size of the head was reduced (microcephaly</text>
+                </annotation>
+                <annotation id="70">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/UPHENO_0046435</infon>
+                    <location length="56" offset="104"/>
+                    <text>shortening and ventral deviation of the nasal structures</text>
+                </annotation>
+                <annotation id="71">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/UPHENO_0046570</infon>
+                    <location length="56" offset="104"/>
+                    <text>shortening and ventral deviation of the nasal structures</text>
+                </annotation>
+                <annotation id="72">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/UPHENO_0046562</infon>
+                    <location length="56" offset="104"/>
+                    <text>shortening and ventral deviation of the nasal structures</text>
+                </annotation>
+                <annotation id="73">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0000327</infon>
+                    <location length="20" offset="162"/>
+                    <text>micrognatia superior</text>
+                </annotation>
+                <annotation id="74">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0002639</infon>
+                    <location length="19" offset="184"/>
+                    <text>shortened mandibles</text>
+                </annotation>
+                <annotation id="75">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0000347</infon>
+                    <location length="19" offset="184"/>
+                    <text>shortened mandibles</text>
+                </annotation>
+                <annotation id="76">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0000175</infon>
+                    <location length="13" offset="234"/>
+                    <text>Palatoschisis</text>
+                </annotation>
+                <annotation id="77">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0000111</infon>
+                    <location length="13" offset="234"/>
+                    <text>Palatoschisis</text>
+                </annotation>
+                <annotation id="78">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0000212</infon>
+                    <location length="20" offset="288"/>
+                    <text>gingival hyperplasia</text>
+                </annotation>
+                <annotation id="79">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0030541</infon>
+                    <location length="77" offset="324"/>
+                    <text>the incisor teeth, which in all cases showed varying degrees of misalignment.</text>
+                </annotation>
+                <annotation id="80">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0011062</infon>
+                    <location length="76" offset="324"/>
+                    <text>the incisor teeth, which in all cases showed varying degrees of misalignment</text>
+                </annotation>
+            </sentence>
+            <sentence>
+                <offset>3049</offset>
+                <text>The eyes demonstrated bilateral symmetrical prolapse, extending several centimetres from the orbits and showed an elongated optic nerve.</text>
+                <annotation id="81">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0000587</infon>
+                    <location length="21" offset="114"/>
+                    <text>elongated optic nerve</text>
+                </annotation>
+                <annotation id="82">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0001330</infon>
+                    <location length="21" offset="114"/>
+                    <text>elongated optic nerve</text>
+                </annotation>
+                <annotation id="83">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_tag">!create</infon>
+                    <infon key="upheno_comment">Long optic nerve</infon>
+                    <location length="21" offset="114"/>
+                    <text>elongated optic nerve</text>
+                </annotation>
+            </sentence>
+            <sentence>
+                <offset>3186</offset>
+                <text>Both orbits were normally developed.</text>
+            </sentence>
+            <sentence>
+                <offset>3224</offset>
+                <text>The calvarium was of reduced size and form with the anterior part protruding and the posterior part being flattened and prolonged caudally.</text>
+                <annotation id="84">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0000929</infon>
+                    <location length="90" offset="48"/>
+                    <text>the anterior part protruding and the posterior part being flattened and prolonged caudally</text>
+                </annotation>
+                <annotation id="85">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/UPHENO_0063525</infon>
+                    <location length="28" offset="48"/>
+                    <text>the anterior part protruding</text>
+                </annotation>
+                <annotation id="86">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0000348</infon>
+                    <location length="28" offset="48"/>
+                    <text>the anterior part protruding</text>
+                </annotation>
+                <annotation id="87">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0030032</infon>
+                    <location length="28" offset="48"/>
+                    <text>the anterior part protruding</text>
+                </annotation>
+                <annotation id="88">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0005759</infon>
+                    <location length="57" offset="81"/>
+                    <text>the posterior part being flattened and prolonged caudally</text>
+                </annotation>
+            </sentence>
+            <sentence>
+                <offset>3365</offset>
+                <text>The fontanel was irregular, open and of increased size.</text>
+                <annotation id="89">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0000084</infon>
+                    <location length="51" offset="4"/>
+                    <text>fontanel was irregular, open and of increased size.</text>
+                </annotation>
+                <annotation id="90">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/UPHENO_0006474</infon>
+                    <location length="50" offset="4"/>
+                    <text>fontanel was irregular, open and of increased size</text>
+                </annotation>
+                <annotation id="91">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0030388</infon>
+                    <location length="50" offset="4"/>
+                    <text>fontanel was irregular, open and of increased size</text>
+                </annotation>
+                <annotation id="92">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0011328</infon>
+                    <location length="50" offset="4"/>
+                    <text>fontanel was irregular, open and of increased size</text>
+                </annotation>
+            </sentence>
+            <sentence>
+                <offset>3423</offset>
+                <text>Parts of the frontal bones were of reduced thickness and in some places, the brain was only covered by a thin connective tissue membrane, subcutaneous tissue and skin.</text>
+                <annotation id="93">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/UPHENO_0080802</infon>
+                    <location length="166" offset="0"/>
+                    <text>Parts of the frontal bones were of reduced thickness and in some places, the brain was only covered by a thin connective tissue membrane, subcutaneous tissue and skin</text>
+                </annotation>
+                <annotation id="94">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0030275</infon>
+                    <location length="166" offset="0"/>
+                    <text>Parts of the frontal bones were of reduced thickness and in some places, the brain was only covered by a thin connective tissue membrane, subcutaneous tissue and skin</text>
+                </annotation>
+            </sentence>
+            <sentence>
+                <offset>3592</offset>
+                <text>Several bilateral symmetrically developed bone ridges inside the cranial cavity let to lobation of cerebral hemispheres (Figs. 2 and 3) and the reduced and abnormally shaped calvarium was associated with microencephaly and compression of the brain leading to caudal displacement, including herniation through the foramen magnum and abnormal shaping, especially of the occipital lobes, mesencephalon and cerebellum.</text>
+                <annotation id="95">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0002683</infon>
+                    <location length="79" offset="0"/>
+                    <text>Several bilateral symmetrically developed bone ridges inside the cranial cavity</text>
+                </annotation>
+                <annotation id="96">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0000074</infon>
+                    <location length="79" offset="0"/>
+                    <text>Several bilateral symmetrically developed bone ridges inside the cranial cavity</text>
+                </annotation>
+                <annotation id="97">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_tag">!rare</infon>
+                    <infon key="upheno_comment">Intracalvarial ridges</infon>
+                    <location length="79" offset="0"/>
+                    <text>Several bilateral symmetrically developed bone ridges inside the cranial cavity</text>
+                </annotation>
+                <annotation id="98">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_tag">!rare</infon>
+                    <infon key="upheno_comment">Caudal brain displacement</infon>
+                    <location length="36" offset="242"/>
+                    <text>brain leading to caudal displacement</text>
+                </annotation>
+                <annotation id="99">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0000914</infon>
+                    <infon key="upheno_tag">?unsure</infon>
+                    <location length="37" offset="290"/>
+                    <text>herniation through the foramen magnum</text>
+                </annotation>
+                <annotation id="100">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_tag">!rare</infon>
+                    <infon key="upheno_comment">Foramen magnum brain herniation</infon>
+                    <location length="37" offset="290"/>
+                    <text>herniation through the foramen magnum</text>
+                </annotation>
+                <annotation id="101">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0001317</infon>
+                    <location length="81" offset="332"/>
+                    <text>abnormal shaping, especially of the occipital lobes, mesencephalon and cerebellum</text>
+                </annotation>
+                <annotation id="102">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0000849</infon>
+                    <location length="81" offset="332"/>
+                    <text>abnormal shaping, especially of the occipital lobes, mesencephalon and cerebellum</text>
+                </annotation>
+                <annotation id="103">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0002418</infon>
+                    <location length="66" offset="332"/>
+                    <text>abnormal shaping, especially of the occipital lobes, mesencephalon</text>
+                </annotation>
+                <annotation id="104">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0000897</infon>
+                    <location length="66" offset="332"/>
+                    <text>abnormal shaping, especially of the occipital lobes, mesencephalon</text>
+                </annotation>
+                <annotation id="105">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0000804</infon>
+                    <location length="51" offset="332"/>
+                    <text>abnormal shaping, especially of the occipital lobes</text>
+                </annotation>
+            </sentence>
+            <sentence>
+                <offset>4008</offset>
+                <text>Transverse serial sections of the brain after formalin fixation revealed severe hydrocephalus with distension and abnormally shaping of the entire ventricular system and in some cases also formation of diverticulas extending dorsally from the lateral ventricles to the cerebral surface.</text>
+                <annotation id="106">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0000238</infon>
+                    <location length="13" offset="80"/>
+                    <text>hydrocephalus</text>
+                </annotation>
+                <annotation id="107">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0001891</infon>
+                    <location length="13" offset="80"/>
+                    <text>hydrocephalus</text>
+                </annotation>
+                <annotation id="108">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0002200</infon>
+                    <location length="66" offset="99"/>
+                    <text>distension and abnormally shaping of the entire ventricular system</text>
+                </annotation>
+                <annotation id="109">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/ZP_0001408</infon>
+                    <location length="66" offset="99"/>
+                    <text>distension and abnormally shaping of the entire ventricular system</text>
+                </annotation>
+                <annotation id="110">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_tag">!rare</infon>
+                    <infon key="upheno_comment">Brain ventricular system diverticulas</infon>
+                    <location length="96" offset="189"/>
+                    <text>formation of diverticulas extending dorsally from the lateral ventricles to the cerebral surface</text>
+                </annotation>
+            </sentence>
+            <sentence>
+                <offset>4296</offset>
+                <text>A lumbar&#13;
+Scoliosis was present in case 4.</text>
+                <annotation id="111">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0004626</infon>
+                    <location length="17" offset="2"/>
+                    <text>lumbar&#13;
+Scoliosis</text>
+                </annotation>
+            </sentence>
+            <sentence>
+                <offset>4340</offset>
+                <text>Histology of the brain was consistent with the gross lesions and characterized by a distended irregularly shaped ventricular system, reduced amount of periventricular neuroparenchyma and abnormally shaped but otherwise morphologically normal structures.</text>
+            </sentence>
+            <sentence>
+                <offset>4595</offset>
+                <text>The eyes showed slight bilateral cataract but were otherwise normally developed although corneal erosions and neovascularization was present in two cases.</text>
+                <annotation id="112">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0000518</infon>
+                    <location length="18" offset="23"/>
+                    <text>bilateral cataract</text>
+                </annotation>
+                <annotation id="113">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0001304</infon>
+                    <location length="18" offset="23"/>
+                    <text>bilateral cataract</text>
+                </annotation>
+                <annotation id="114">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/UPHENO_7000546</infon>
+                    <location length="39" offset="89"/>
+                    <text>corneal erosions and neovascularization</text>
+                </annotation>
+                <annotation id="115">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0011496</infon>
+                    <location length="39" offset="89"/>
+                    <text>corneal erosions and neovascularization</text>
+                </annotation>
+                <annotation id="116">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0200020</infon>
+                    <location length="16" offset="89"/>
+                    <text>corneal erosions</text>
+                </annotation>
+            </sentence>
+            <sentence>
+                <offset>4752</offset>
+                <text>Foci of acute haemorrhage were present in several tissues, but otherwise lesions were not observed.</text>
+                <annotation id="117">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0001634</infon>
+                    <location length="25" offset="0"/>
+                    <text>Foci of acute haemorrhage</text>
+                </annotation>
+            </sentence>
+            <sentence>
+                <offset>4853</offset>
+                <text>Gross morphology of the brain.</text>
+            </sentence>
+            <sentence>
+                <offset>4884</offset>
+                <text>The brain is of reduced size and abnormal shape.</text>
+                <annotation id="118">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/UPHENO_0069452</infon>
+                    <location length="12" offset="16"/>
+                    <text>reduced size</text>
+                </annotation>
+                <annotation id="119">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0000774</infon>
+                    <location length="12" offset="16"/>
+                    <text>reduced size</text>
+                </annotation>
+                <annotation id="120">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0012443</infon>
+                    <location length="14" offset="33"/>
+                    <text>abnormal shape</text>
+                </annotation>
+                <annotation id="121">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0002152</infon>
+                    <location length="14" offset="33"/>
+                    <text>abnormal shape</text>
+                </annotation>
+            </sentence>
+            <sentence>
+                <offset>4933</offset>
+                <text>The cerebral hemispheres are divided into multiple lobes (arrows) by sulci developed due to the bony ridges in the cranial vault (not visible; See Fig. 2).</text>
+                <annotation id="122">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0002060</infon>
+                    <location length="124" offset="4"/>
+                    <text>cerebral hemispheres are divided into multiple lobes (arrows) by sulci developed due to the bony ridges in the cranial vault</text>
+                </annotation>
+                <annotation id="123">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_tag">!rare</infon>
+                    <infon key="upheno_comment">Cerebral lobation</infon>
+                    <location length="70" offset="4"/>
+                    <text>cerebral hemispheres are divided into multiple lobes (arrows) by sulci</text>
+                </annotation>
+            </sentence>
+            <sentence>
+                <offset>5089</offset>
+                <text>The cerebellum is compressed, malformed and longitudinally elongated.</text>
+                <annotation id="124">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/HP_0001317</infon>
+                    <location length="64" offset="4"/>
+                    <text>cerebellum is compressed, malformed and longitudinally elongated</text>
+                </annotation>
+                <annotation id="125">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0000849</infon>
+                    <location length="64" offset="4"/>
+                    <text>cerebellum is compressed, malformed and longitudinally elongated</text>
+                </annotation>
+                <annotation id="126">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_tag">!rare</infon>
+                    <infon key="upheno_comment">Cerebellar elongation</infon>
+                    <location length="64" offset="4"/>
+                    <text>cerebellum is compressed, malformed and longitudinally elongated</text>
+                </annotation>
+                <annotation id="127">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/UPHENO_0068984</infon>
+                    <location length="24" offset="4"/>
+                    <text>cerebellum is compressed</text>
+                </annotation>
+                <annotation id="128">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_term">http://purl.obolibrary.org/obo/MP_0000852</infon>
+                    <location length="24" offset="4"/>
+                    <text>cerebellum is compressed</text>
+                </annotation>
+            </sentence>
+            <sentence>
+                <offset>5160</offset>
+                <text>Gross morphology of the cranial vault.</text>
+            </sentence>
+            <sentence>
+                <offset>5199</offset>
+                <text>Bilateral symmetrical bony ridges (indicated by arrowheads in the left side) are present inside the cranial vault and cause pathologic lobation of the cerebrum.</text>
+                <annotation id="129">
+                    <infon key="type">webanno.custom.Phenotypes</infon>
+                    <infon key="upheno_tag">!rare</infon>
+                    <infon key="upheno_comment">Cerebral lobation</infon>
+                    <location length="35" offset="124"/>
+                    <text>pathologic lobation of the cerebrum</text>
+                </annotation>
+            </sentence>
+            <sentence>
+                <offset>5362</offset>
+                <text>The lethal phenotype was designated FDS due to the striking dysplasia of the vicerocranium.</text>
+            </sentence>
+            <sentence>
+                <offset>5455</offset>
+                <text>The very low frequency of FDS affected offspring (around 0.5%) and the normal phenotypes of the sire and the dams suggest either a recessive disorder, a dominant inheritance with incomplete penetrance or a mosaic germline mutation.</text>
+            </sentence>
+            <sentence>
+                <offset>5687</offset>
+                <text>A single recessive mutation could be excluded as the affected animals did not show any shared homozygous IBD genome segments.</text>
+            </sentence>
+            <sentence>
+                <offset>5813</offset>
+                <text>Linkage and haplotype analysis provided evidence for a paternally inherited dominant mutation.</text>
+            </sentence>
+        </passage>
+    </document>
+</collection>
